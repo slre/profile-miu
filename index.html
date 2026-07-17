@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Salvador Lara — Front-End Developer | IT Engineer</title>
+    <meta
+      name="description"
+      content="Salvador Lara — Front-End Developer and IT Engineer with 8+ years of experience in Angular, JavaScript, TypeScript and UI/UX. Professional portfolio."
+    />
+    <meta name="author" content="Salvador Lara" />
+    <meta name="theme-color" content="#1976d2" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Salvador Lara — Front-End Developer | IT Engineer" />
+    <meta
+      property="og:description"
+      content="Front-End Developer with 8+ years in Angular, JavaScript, TypeScript and UI/UX."
+    />
+
+    <!-- Prevent theme flash before React boots -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = stored ? stored === 'dark' : prefersDark;
+          document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
